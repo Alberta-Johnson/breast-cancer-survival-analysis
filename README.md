@@ -53,8 +53,8 @@ Patients who were alive at the end of follow-up were treated as right-censored o
 
 ## Repository Files
 
-- `analysis.R` — R code used for data preparation, exploratory analysis, survival modeling, and model diagnostics
-- `report.pdf` — Full statistical analysis report
+- [`Analysis.R`](Analysis.R) — R code used for data preparation, exploratory analysis, survival modeling, and model diagnostics
+- [`Breast_Cancer_Survival_Analysis.pdf`](Breast_Cancer_Survival_Analysis.pdf) — Full statistical analysis report
 
 ## Reproducibility
 
@@ -69,3 +69,5 @@ Most predictors showed no meaningful evidence of violating the proportional haza
 ## Project Report
 
 The full statistical report provides detailed results, survival curves, hazard ratio estimates, model interpretation, and proportional hazards diagnostics.
+
+**[View the Full Statistical Report](Breast_Cancer_Survival_Analysis.pdf)**
