@@ -1,6 +1,5 @@
 # ============================================================================
 # Breast Cancer Survival Analysis
-# SRM 611: Advanced Data Analysis
 # Alberta A. Johnson
 #
 # Reproducible workflow for descriptive statistics, Kaplan-Meier estimation,
